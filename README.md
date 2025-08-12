@@ -151,7 +151,7 @@ This project demonstrates concepts relevant to:
 
 ## 🤝 Acknowledgments
 
-Special thanks to **supremeapollo** for their invaluable help and contributions to this project.
+Special thanks to **[supremeapollo](https://github.com/supremeapollo)** for their invaluable help and contributions to this project.
 
 ## 📝 License
 
